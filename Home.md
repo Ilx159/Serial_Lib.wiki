@@ -1,7 +1,6 @@
 # 📡 Serial Communication Library in C
 
 [![License: GPL v3](https://www.gnu.org/graphics/gplv3-or-later.png)
-[![Build Status](https://github.com/seu-usuario/serial-lib-c/actions/workflows/cmake.yml/badge.svg)](https://github.com/seu-usuario/serial-lib-c/actions)
 
 Uma biblioteca em C para comunicação serial (UART) com suporte a configurações personalizadas e operações assíncronas via threads.
 
